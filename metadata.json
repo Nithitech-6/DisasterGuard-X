@@ -1,0 +1,6 @@
+{
+  "name": "DISASTERGUARD AI",
+  "description": "AI-powered Disaster Management and Intelligence Platform for hazard monitoring, GIS spatial visualization, remote sensing analysis, and Gemini-grounded preparedness guidance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
